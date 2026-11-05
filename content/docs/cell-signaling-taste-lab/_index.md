@@ -80,7 +80,7 @@ Sweet ratings decreased for all four sweet-tasting samples: sugar by 4.07 points
 
 **Observations.** The most surprising result was that salt tasted saltier after the tea (+1.18, interval lower bound only 0.09 below 0), and Sour Patch Kid sourness also rose slightly (+0.83).
 
-<audio controls src="/apbio/images/cell-signaling-taste-lab/audio_of_tasting.mp3"></audio>
+<audio controls preload="metadata" src="/apbio/images/cell-signaling-taste-lab/audio_of_tasting.mp3"></audio>
 
 *Audio. Recording of the tasting session.*
 
