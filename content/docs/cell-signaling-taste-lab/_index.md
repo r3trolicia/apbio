@@ -22,6 +22,9 @@ Our research question was: *Which taste qualities does Gymnema sylvestre tea cha
 
 **Materials (per student):** paper plate; a pinch each of salt, sugar, aspartame (Equal), and MSG; 2 M&Ms of one color; 2 Sour Patch Kids of one color; a cup of *Gymnema sylvestre* tea; a cup of water; a spitting cup; a personal spoon.
 
+![Plate of samples: salt, aspartame, sugar, M&M, Sour Patch Kid, MSG](/apbio/images/cell-signaling-taste-lab/plate_of_samples.jpg)
+*Photo. One student plate with the six samples, tasted in a fixed order.*
+
 Twenty-three students participated (n = 23). Two sheets were blank and some cells were empty, so each Table 3 row uses 22 or 23 paired ratings. Students tasted the six samples in a fixed order (salt, aspartame, sugar, M&M, Sour Patch Kid, MSG) and rinsed with water after each. After every sample they rated salty, sweet, bitter, sour, and savory (umami) from 0 (no taste) to 10 (very intense). Each student then swished 1 oz of Gymnema tea for 1 minute, waited 1 minute, rinsed, and re-tasted and re-rated all six samples in the same order with the same candy colors and rinsing. Because every student rated the samples before and after the tea, each student's pre-tea ratings (Table 1) served as the control for his or her own post-tea ratings (Table 2). The written procedure was followed without changes.
 
 ## Results
@@ -76,6 +79,10 @@ Twenty-three students participated (n = 23). Two sheets were blank and some cell
 Sweet ratings decreased for all four sweet-tasting samples: sugar by 4.07 points (67%), M&M by 4.37 (55%), Sour Patch Kid by 2.80 (42%), and aspartame by 2.18 (28%). The mean change ± 2 SEM excluded 0 for each of these four rows (sugar −5.02 to −3.12, M&M −5.47 to −3.27, Sour Patch Kid −3.80 to −1.80, aspartame −3.55 to −0.82). The other four rows changed by 0.05 to 1.18 points and every interval included 0: salt salty +1.18, M&M bitter +0.55, Sour Patch Kid sour +0.83, and MSG savory +0.05. Two additional ratings not in Table 3, MSG bitter (−0.13, interval −0.99 to 0.73) and MSG salty (−0.11, interval −1.43 to 1.21), also included 0.
 
 **Observations.** The most surprising result was that salt tasted saltier after the tea (+1.18, interval lower bound only 0.09 below 0), and Sour Patch Kid sourness also rose slightly (+0.83).
+
+<audio controls src="/apbio/images/cell-signaling-taste-lab/audio_of_tasting.mp3"></audio>
+
+*Audio. Recording of the tasting session.*
 
 ## Discussion
 
