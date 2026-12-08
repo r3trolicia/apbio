@@ -12,6 +12,8 @@ How do cells stay alive and make new cells? This review connects three ideas: ce
 
 By Adrian Soto · [Download the seven-slide presentation (.odp)](ap-bio-review.odp)
 
+<iframe title="AP Biology Semester 1 Review slideshow" src="https://docs.google.com/presentation/d/e/2PACX-1vS52ucRO4MvCcVaCRVlZEL5dawQ071b96wctUbMuEFc8mpd_ErKlYElljfTfzkvxvugsB0-TEofonA4/pubembed?start=false&amp;loop=false&amp;delayms=3000" width="960" height="569" style="display:block;width:100%;height:auto;aspect-ratio:960 / 569;border:0" allowfullscreen></iframe>
+
 ## Cell structure
 
 ![Chloroplast diagram showing the light reactions in the thylakoid membranes and the Calvin cycle in the stroma](cell-structure.png)
